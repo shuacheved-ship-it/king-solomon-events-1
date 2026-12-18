@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>King Solomon Events by Chef Zeff | Luxury Kosher Catering</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel, Cormorant Garamond, Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        slatePrimary: '#5A747E',
+                        slateDark: '#455A62',
+                        gold: '#C59B3B',
+                        goldLight: '#DFB95E',
+                        offWhite: '#F5F5F2',
+                    },
+                    fontFamily: {
+                        display: ['Cinzel', 'serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS for Animations, Form Styling & Refined Aesthetics -->
+    <style>
+        body {
+            background-color: #5A747E;
+            color: #F5F5F2;
+            font-family: 'Montserrat', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        /* Subtle scroll-reveal transition */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Gentle bounce for the downward scroll indicator */
+        @keyframes gentleBounce {
+            0%, 100% { transform: translateY(0); opacity: 0.7; }
+            50% { transform: translateY(8px); opacity: 1; }
+        }
+        .scroll-indicator {
+            animation: gentleBounce 2.6s ease-in-out infinite;
+        }
+
+        /* Minimalist bottom-border form inputs */
+        .luxury-input {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(197, 155, 59, 0.45);
+            color: #F5F5F2;
+            border-radius: 0;
+            transition: border-color 0.3s ease;
+        }
+
+        .luxury-input:focus {
+            outline: none;
+            border-bottom-color: #C59B3B;
+        }
+
+        .luxury-input::placeholder {
+            color: rgba(245, 245, 242, 0.55);
+            font-weight: 300;
+        }
+
+        /* Style select dropdown options to match the dark slate theme */
+        select.luxury-input option {
+            background-color: #455A62;
+            color: #F5F5F2;
+        }
+
+        /* Subtle hairline divider */
+        .gold-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent 0%, rgba(197, 155, 59, 0.65) 50%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="bg-slatePrimary text-offWhite selection:bg-gold selection:text-slateDark">
+
+    <!-- ==================== 1. MINIMALIST FULL-SCREEN HERO ==================== -->
+    <header class="relative min-h-screen w-full flex flex-col items-center justify-center px-6 py-12 bg-slatePrimary">
+        <div class="flex flex-col items-center text-center max-w-xl w-full reveal active">
+            <!-- Inline SVG Emblem Matching Your Uploaded Logo (Zero harsh box edges) -->
+            <div class="mb-6 w-36 sm:w-44 md:w-52 mx-auto flex items-center justify-center" aria-hidden="true">
+                <svg viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="block w-full h-auto mx-auto drop-shadow-sm">
+                    <defs>
+                        <linearGradient id="crownGold" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#DFB95E"/>
+                            <stop offset="100%" stop-color="#B88E2E"/>
+                        </linearGradient>
+                    </defs>
+                    <!-- Left Outer Wing -->
+                    <path d="M28 24 L52 106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+                    <path d="M49 34 L62 78" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+                    <!-- Right Outer Wing -->
+                    <path d="M212 24 L188 106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+                    <path d="M191 34 L178 78" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+                    <!-- Outer Main Peak -->
+                    <path d="M52 106 L120 12 L188 106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+                    <!-- Inner Parallel Peak -->
+                    <path d="M74 106 L120 42 L166 106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+                    <!-- Center Solid-Outlined Triangle -->
+                    <path d="M98 106 L120 74 L142 106 Z" stroke="url(#crownGold)" stroke-width="6.5" stroke-linejoin="miter"/>
+                    <!-- Left & Right Base Bars -->
+                    <line x1="48.5" y1="106" x2="77.5" y2="106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt"/>
+                    <line x1="162.5" y1="106" x2="191.5" y2="106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt"/>
+                </svg>
+            </div>
+
+            <!-- Brand Title -->
+            <h1 class="font-display text-2xl sm:text-4xl md:text-[2.65rem] tracking-[0.14em] text-offWhite leading-tight uppercase">
+                King Solomon Events
+            </h1>
+
+            <!-- Script/Italic Subtitle -->
+            <p class="font-serif italic text-3xl sm:text-4xl md:text-5xl text-gold mt-1 mb-8 tracking-wide">
+                by Chef Zeff
+            </p>
+
+            <!-- Direct Clickable Contact Info -->
+            <div class="flex flex-col items-center space-y-2.5 text-sm sm:text-base tracking-[0.12em] font-light">
+                <a href="tel:9175362289"
+                   class="text-offWhite hover:text-gold transition-colors duration-300 text-lg sm:text-xl tracking-[0.16em]">
+                    917-536-2289
+                </a>
+                <a href="mailto:Shlomo@kingsolomonevents.com"
+                   class="text-offWhite/85 hover:text-gold transition-colors duration-300 text-xs sm:text-sm tracking-[0.14em] uppercase">
+                    Shlomo@kingsolomonevents.com
+                </a>
+            </div>
+        </div>
+
+        <!-- Subtle Downward Scroll Indicator -->
+        <a href="#services"
+           aria-label="Scroll to offerings"
+           class="absolute bottom-8 inset-x-0 mx-auto w-fit flex flex-col items-center text-gold hover:text-goldLight transition-colors p-2">
+            <span class="text-[10px] tracking-[0.3em] uppercase mb-2 font-light text-offWhite/75 scroll-indicator">Explore</span>
+            <svg width="20" height="28" viewBox="0 0 20 28" fill="none" xmlns="http://www.w3.org/2000/svg" class="scroll-indicator">
+                <line x1="10" y1="0" x2="10" y2="25" stroke="currentColor" stroke-width="1"/>
+                <path d="M4 19L10 25L16 19" stroke="currentColor" stroke-width="1" fill="none"/>
+            </svg>
+        </a>
+    </header>
+
+    <!-- ==================== 2. SERVICES SECTION ==================== -->
+    <main id="services" class="w-full bg-slatePrimary px-6 py-24 sm:py-32">
+        <div class="max-w-3xl mx-auto">
+
+            <!-- Section Eyebrow -->
+            <div class="text-center mb-16 sm:mb-20 reveal">
+                <p class="text-xs tracking-[0.35em] uppercase text-gold font-normal mb-3">Culinary Offerings</p>
+                <h2 class="font-display text-xl sm:text-2xl md:text-3xl tracking-[0.18em] text-offWhite uppercase">
+                    Bespoke Kosher Catering
+                </h2>
+            </div>
+
+            <!-- Thin Gold Divider -->
+            <div class="gold-divider w-full mb-16 sm:mb-20 reveal"></div>
+
+            <!-- Offering 1: Shabbos Catering -->
+            <section class="text-center py-8 sm:py-12 reveal">
+                <span class="text-[11px] tracking-[0.3em] text-gold/90 uppercase block mb-3">01</span>
+                <h3 class="font-display text-xl sm:text-2xl tracking-[0.16em] text-offWhite uppercase mb-5">
+                    Shabbos Catering
+                </h3>
+                <p class="font-serif text-xl sm:text-2xl text-offWhite/90 leading-relaxed max-w-xl mx-auto font-normal">
+                    Elevated, effortless Erev Shabbos, Friday night, Shabbos day and Shalosh Seudos menus crafted from scratch for your guests.
+                </p>
+            </section>
+
+            <!-- Thin Gold Divider -->
+            <div class="gold-divider w-full my-12 sm:my-16 reveal"></div>
+
+            <!-- Offering 2: Private Chef Concierge -->
+            <section class="text-center py-8 sm:py-12 reveal">
+                <span class="text-[11px] tracking-[0.3em] text-gold/90 uppercase block mb-3">02</span>
+                <h3 class="font-display text-xl sm:text-2xl tracking-[0.16em] text-offWhite uppercase mb-5">
+                    Private Chef Concierge
+                </h3>
+                <p class="font-serif text-xl sm:text-2xl text-offWhite/90 leading-relaxed max-w-xl mx-auto font-normal">
+                    Bespoke in-home culinary experiences, multi-course plated dinners, and full kitchen management tailored to your preferences.
+                </p>
+            </section>
+
+            <!-- Thin Gold Divider -->
+            <div class="gold-divider w-full my-12 sm:my-16 reveal"></div>
+
+            <!-- Offering 3: Yom Tov Cooking -->
+            <section class="text-center py-8 sm:py-12 reveal">
+                <span class="text-[11px] tracking-[0.3em] text-gold/90 uppercase block mb-3">03</span>
+                <h3 class="font-display text-xl sm:text-2xl tracking-[0.16em] text-offWhite uppercase mb-5">
+                    Yom Tov Cooking
+                </h3>
+                <p class="font-serif text-xl sm:text-2xl text-offWhite/90 leading-relaxed max-w-xl mx-auto font-normal">
+                    Full holiday menu planning, preparation, and delivery so you can host effortlessly throughout the entire Yom Tov.
+                </p>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- ==================== 3. QUICK INQUIRY FORM & FOOTER ==================== -->
+    <footer id="contact" class="w-full bg-slateDark px-6 pt-24 pb-14 border-t border-gold/25">
+        <div class="max-w-xl mx-auto">
+
+            <!-- Section Heading -->
+            <div class="text-center mb-14 reveal">
+                <p class="text-xs tracking-[0.35em] uppercase text-gold mb-3">Inquire</p>
+                <h2 class="font-display text-2xl sm:text-3xl tracking-[0.16em] text-offWhite uppercase mb-4">
+                    Plan Your Event
+                </h2>
+                <p class="text-sm text-offWhite/75 font-light tracking-wide">
+                    Share a few details below and Chef Zeff will be in touch personally.
+                </p>
+            </div>
+
+            <!-- Quick Inquiry Form -->
+            <!--
+                TO CONNECT THIS FORM TO YOUR EMAIL (Shlomo@kingsolomonevents.com):
+                Sign up for a free endpoint at https://formspree.io or https://web3forms.com
+                and replace the "#" in action="#" below with your unique endpoint URL.
+            -->
+            <form id="inquiryForm" action="#" method="POST" class="space-y-8 reveal" novalidate>
+                <!-- Full Name -->
+                <div>
+                    <label for="fullName" class="block text-[11px] tracking-[0.22em] uppercase text-gold mb-2">
+                        Full Name *
+                    </label>
+                    <input type="text" id="fullName" name="fullName" required
+                           placeholder="Your name"
+                           class="luxury-input w-full py-3 text-sm sm:text-base font-light">
+                </div>
+
+                <!-- Email or Phone Number -->
+                <div>
+                    <label for="contactInfo" class="block text-[11px] tracking-[0.22em] uppercase text-gold mb-2">
+                        Email or Phone Number *
+                    </label>
+                    <input type="text" id="contactInfo" name="contactInfo" required
+                           placeholder="How can Chef Zeff reach you?"
+                           class="luxury-input w-full py-3 text-sm sm:text-base font-light">
+                </div>
+
+                <!-- Service Type Dropdown -->
+                <div>
+                    <label for="serviceType" class="block text-[11px] tracking-[0.22em] uppercase text-gold mb-2">
+                        Service Type
+                    </label>
+                    <select id="serviceType" name="serviceType"
+                            class="luxury-input w-full py-3 text-sm sm:text-base font-light cursor-pointer">
+                        <option value="Shabbos Catering">Shabbos Catering</option>
+                        <option value="Private Chef Concierge">Private Chef Concierge</option>
+                        <option value="Yom Tov Cooking">Yom Tov Cooking</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <!-- Event Date & Guest Count (Optional) -->
+                <div>
+                    <label for="eventDetails" class="block text-[11px] tracking-[0.22em] uppercase text-gold mb-2">
+                        Event Date &amp; Guest Count <span class="text-offWhite/50 normal-case tracking-normal">(Optional)</span>
+                    </label>
+                    <input type="text" id="eventDetails" name="eventDetails"
+                           placeholder="e.g., Next Friday night, 18 guests"
+                           class="luxury-input w-full py-3 text-sm sm:text-base font-light">
+                </div>
+
+                <!-- Short Message -->
+                <div>
+                    <label for="message" class="block text-[11px] tracking-[0.22em] uppercase text-gold mb-2">
+                        Message *
+                    </label>
+                    <textarea id="message" name="message" rows="3" required
+                              placeholder="Tell us about your menu preferences or special requests..."
+                              class="luxury-input w-full py-3 text-sm sm:text-base font-light resize-none"></textarea>
+                </div>
+
+                <!-- Inline Validation Error Message Box -->
+                <div id="formError" class="hidden text-xs sm:text-sm text-goldLight tracking-wide text-center py-2 border border-gold/40 bg-slatePrimary/40 rounded">
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-4 text-center">
+                    <button type="submit"
+                            class="inline-block w-full sm:w-auto px-12 py-4 border border-gold text-gold hover:bg-gold hover:text-slateDark transition-all duration-300 font-display text-xs tracking-[0.28em] uppercase cursor-pointer">
+                        Send Inquiry
+                    </button>
+                </div>
+            </form>
+
+            <!-- Confirmation Message (Shown After Successful Submit) -->
+            <div id="formSuccess" class="hidden text-center py-12 px-6 border border-gold/40 bg-slatePrimary/30 reveal active">
+                <p class="font-display text-lg tracking-[0.18em] text-gold uppercase mb-3">Inquiry Received</p>
+                <p class="font-serif text-xl sm:text-2xl text-offWhite leading-relaxed">
+                    Thank you! Chef Zeff will be in touch shortly.
+                </p>
+            </div>
+
+            <!-- Direct Contact & Copyright -->
+            <div class="mt-24 pt-10 border-t border-gold/20 text-center space-y-4">
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-5 text-xs sm:text-sm tracking-[0.14em] font-light">
+                    <a href="tel:9175362289" class="text-offWhite hover:text-gold transition-colors">
+                        917-536-2289
+                    </a>
+                    <span class="hidden sm:inline text-gold/60">|</span>
+                    <a href="mailto:Shlomo@kingsolomonevents.com" class="text-offWhite hover:text-gold transition-colors uppercase">
+                        Shlomo@kingsolomonevents.com
+                    </a>
+                </div>
+                <p class="text-[11px] tracking-[0.18em] text-offWhite/55 uppercase pt-2">
+                    &copy; <span id="currentYear"></span> King Solomon Events by Chef Zeff. All rights reserved.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- ==================== LIGHTWEIGHT JAVASCRIPT ==================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set current year automatically
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+            // IntersectionObserver for smooth scroll-reveal animations
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12,
+                rootMargin: '0px 0px -40px 0px'
+            });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // Client-side validation & feedback for the Quick Inquiry Form
+            const form = document.getElementById('inquiryForm');
+            const formError = document.getElementById('formError');
+            const formSuccess = document.getElementById('formSuccess');
+
+            form.addEventListener('submit', (e) => {
+                const fullName = document.getElementById('fullName').value.trim();
+                const contactInfo = document.getElementById('contactInfo').value.trim();
+                const message = document.getElementById('message').value.trim();
+
+                // Reset error state
+                formError.classList.add('hidden');
+                formError.textContent = '';
+
+                // Validate required fields
+                if (!fullName || !contactInfo || !message) {
+                    e.preventDefault();
+                    formError.textContent = 'Please complete your name, contact information, and a short message.';
+                    formError.classList.remove('hidden');
+                    return;
+                }
+
+                // If action is still the placeholder "#", show instant client-side confirmation
+                const actionUrl = form.getAttribute('action');
+                if (!actionUrl || actionUrl === '#') {
+                    e.preventDefault();
+                    form.classList.add('hidden');
+                    formSuccess.classList.remove('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
